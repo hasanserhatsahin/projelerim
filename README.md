@@ -19,10 +19,10 @@ Saha satış ekipleri için mobil uygulama ve üyelik sunucusu. Yapay zekâ dest
 Sunucu testleri (Node.js 22.5+): `cd satis-takip/server && npm test`
 
 ## Serhat Oto Tamir
-Oto yedek parça mağazası için e-ticaret web uygulaması (Spring Boot, React, PostgreSQL). Bitirme projesi.
+Oto yedek parça mağazası için e-ticaret web uygulaması. Bitirme projesi, Ekim 2026.
 
-**Katkım:**
-- Docker ile tüm sistemin tek komutla çalıştırılması
-- GitHub Actions ile CI/CD: derleme, test, güvenlik taraması ve uçtan uca kontrol
-- Prometheus ve Grafana ile izleme
-- Backend birim testleri (JUnit 5)
+- Ürün, sepet, kupon, sipariş ve iade yönetimi
+- JWT ile giriş, müşteri ve yönetici yetkileri
+- Docker, GitHub Actions ile CI/CD, Prometheus ve Grafana ile izleme
+
+**Teknolojiler:** Java, Spring Boot, React, PostgreSQL, Docker
