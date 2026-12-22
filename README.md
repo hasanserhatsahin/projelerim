@@ -17,12 +17,3 @@ Saha satış ekipleri için mobil uygulama ve üyelik sunucusu. Yapay zekâ dest
 | [satis-takip/server](satis-takip/server) | Üyelik ve lisans sunucusu |
 
 Sunucu testleri (Node.js 22.5+): `cd satis-takip/server && npm test`
-
-## Serhat Oto Tamir
-Oto yedek parça mağazası için e-ticaret web uygulaması. Bitirme projesi, Ekim 2026.
-
-- Ürün, sepet, kupon, sipariş ve iade yönetimi
-- JWT ile giriş, müşteri ve yönetici yetkileri
-- Docker, GitHub Actions ile CI/CD, Prometheus ve Grafana ile izleme
-
-**Teknolojiler:** Java, Spring Boot, React, PostgreSQL, Docker
