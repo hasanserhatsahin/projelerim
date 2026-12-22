@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Satış Takip",
+    "slug": "satis-takip",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.satistakip.app",
+      "infoPlist": {
+        "UISupportedExternalAccessoryProtocols": [
+          "com.zebra.rawport"
+        ],
+        "NSBluetoothAlwaysUsageDescription": "Zebra yazıcıya bağlanmak için Bluetooth kullanılır.",
+        "NSLocalNetworkUsageDescription": "Ağ yazıcısına bağlanmak için kullanılır."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.satistakip.app",
+      "permissions": [
+        "android.permission.BLUETOOTH",
+        "android.permission.BLUETOOTH_ADMIN",
+        "android.permission.BLUETOOTH_CONNECT",
+        "android.permission.BLUETOOTH_SCAN",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.INTERNET"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-sharing",
+      "expo-router",
+      "expo-secure-store",
+      "./plugins/withBluetoothClassicFix",
+      "expo-build-properties"
+    ],
+    "scheme": "satistakip"
+  }
+}

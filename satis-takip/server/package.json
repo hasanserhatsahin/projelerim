@@ -1,0 +1,13 @@
+{
+  "name": "satis-takip-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Satış Takip üyelik, lisans ve kullanıcı yönetimi sunucusu",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node index.mjs",
+    "start:lan": "HOST=0.0.0.0 node index.mjs",
+    "test": "node test.mjs"
+  }
+}
